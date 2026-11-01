@@ -1,4 +1,4 @@
-# Contributing to timecraft-community-presets
+# Contributing to TimeCraft Community Presets
 
 Code contributions are not currently accepted; suggestions, bug reports, and
 comments are welcome. Preset and schedule ideas are the heart of this

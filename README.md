@@ -1,4 +1,4 @@
-# timecraft-community-presets
+# TimeCraft Community Presets
 
 Open catalog of application categorization rules and daily schedule templates
 for TimeCraft. The catalog lets families import community-tested presets —
